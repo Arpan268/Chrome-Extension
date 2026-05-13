@@ -35,6 +35,6 @@ ul{
 li{
     margin-top: 5px;
 }
-#anchor{
+li a{
     color: #5f9341;
 }

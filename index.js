@@ -15,7 +15,7 @@ function render(leads) {
     for (let i = 0; i < leads.length; i++) {
         listitems += `
     <li>
-    <a id="anchor" href='${leads[i]}' target='_blank'>${leads[i]}</a>
+    <a href='${leads[i]}' target='_blank'>${leads[i]}</a>
     </li>`
     }
     ulel.innerHTML = listitems
